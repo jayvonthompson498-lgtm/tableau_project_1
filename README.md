@@ -52,3 +52,6 @@ In conclusion, being a k9 dog is a dangerous job and we should take better safet
 - **Analytical Thinking:** Asking questions and identifying patterns worth investigating.
 - **Data Interpretation:** Explaining what the results reveal.
 - **Critical Thinking:** Recognizing limitations and avoiding unsupported conclusions.
+
+4. AI Productivty 
+- **Microsoft Copilot:** To create a skills showcased section for project read me. 
