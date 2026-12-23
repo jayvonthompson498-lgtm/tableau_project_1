@@ -14,19 +14,19 @@ In this project I aim to analyze recorded k9 deaths to identify patterns related
 
 ## Key Findings 
 
-The most common dog breeds amongst k9 deaths were German Shepard (189), Belgian Malinois (139), Unknown (91), Labrador Retriever (23), and Dutch Shepherd (16). German Shepard & Belgian Malinois being the lead for most used K9 dogs and highest amount of death isn’t a surprise. But the question I have is why these dogs are mostly used. Is it being of specific attributes such as size and aggression or sense of smell that is superior over other dog breeds. The third highest were unknown breeds or not tracked. I wonder if this is because the data dated as far back as 1961, and that was something they didn’t think was important to track then.  
+German Shepherd (189) had the highest number of recorded deaths, followed by Belgian Malinois (139), followed by Unknown (91). These findings raise a few questions. Are German Shepherds and Belgian Malinois the most common k9 breeds due to size, sense of smell and aggression? Also, are unknown breeds being tracked due to incomplete recordkeeping, considering data begins in 1961?
+
+Males (440) were the leading cause of death, followed by females (32). Are male k9 dogs more commonly used than female k9 dogs? If so, is it because of characteristics such as size, sense of smell, aggression and behavior? 
+
+California (59) led states in most common deaths, followed by Florida (56), Arizona (33), Texas (31) and Virginia (24). These are states known to have high temperatures. Are these k9 dogs dying of dehydrating or heat related deaths?
+
+Chicago Police Department (8), Phoenix Police Department (7), U.S. Border Patrol (6) were the leading deaths by departments. There are no significant trends from these findings that require further analysis.  
  
-Death among sex was led by males (440) and followed by females (32). K9 dogs being mostly male dominated makes sense for attributes such as size and aggression. But what was the reasoning for choosing female dogs? Was that a decision based on characteristics, department or other leading factors? And why are female dogs not used most frequently?
- 
-The most common deaths by state were California (59), Florida (56), Arizona (33), Texas (31) and Virginia (24). If you look at the most common deaths by state chart keys findings and then the most leading cause of death, you will see an unfortunate trend. The second leading cause of death was heatstroke (87). This goes hand and hand with the top 5 leading states because these states are all known to get high in temperature. 
- 
-The leading deaths by department were Chicago Police Department (8), Phoenix Police Department (7), U.S. Border Patrol (6), Norfolk Police Department (5), Pittsburgh Bureau of Police (5). These findings do not stand out enough to make a bold statement and say that one of these departments is doing something corrupt. You look at the leading departments in the places they are in Chicago, Illinois which has high crime rates, and Phoenix, Arizona which is extremely hot.  
- 
-The day of the week deaths occurred chart showed Wednesday (88), Thursday (84), Tuesday (78), Monday (73), Friday (71), Sunday (57) and Saturday (52). There isn’t much to gain from these findings, but you can draw the conclusions that death is most frequent to happen on the weekdays rather than the weekends
- 
-The most common ages of death were 2 years (45), 3 years (58), 4 years (48), 5 years (54), 6 years (41), 7 years (35). This is very unfortunate because the average age of a dog's lifespan is around 10-13 years. And these K9 dogs are dying at extremely young ages. It makes me think that this is a high stress job and how many dogs are dying outside of being on the job due to things such as stress? Aside from personal opinion you see younger dogs having higher death counts. This is most likely due to departments wanting more youth dogs for the characteristics, skills or abilities rather than dogs who are older in age.  
- 
-This is some of the most concerning information from these findings.  Gunfire being the most common with 147 makes the most sense. Heat strokes with 87 is unfortunate, but made sense with the states they were located in. Struck by vehicle with 59 and automobile with 29 are similar, but with high-speed chases and individuals trying to invade or being in busy areas makes sense. Some of these deaths, while less common, are head scratching. Dogs dying from falling (27), stabbings (24), on duty related illnesses (20), assaults, exposure to toxins and training accidents, drowning seem a bit avoidable. 
+Wednesday (88) and Thursday (84) were the most common day of the week deaths occurred. Sunday (57) and Saturday (52) were the least common days of the week. Do more officers work during the weekday rather than weekends, leading to less accidents happening?
+
+3 years (58), 5 years (54), 4 years (48) and 2 years (45) were the most common ages of death. 12 years (2), 11 years (4), and 10 years (6) were the least common ages. Are younger dogs more desirable than older dogs due to characteristics such as sense of smell, youth, activity and energy? Should we consider there being a minimum age for k9 dogs? 
+
+Gunfire (147) was the leading cause of death, followed by heatstroke (87), stuck by car (59), automobile (29), fall (27), gunfire inadvertent (26), stabbed (24). Other notable deaths are duty related illness, assaults, exposure to toxins, training accidents and drowning. Would more rules, regulations, safety precautions and policies prevent some of these deaths? 
 
 ## Conclusion 
 
