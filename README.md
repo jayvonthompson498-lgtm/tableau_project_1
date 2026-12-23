@@ -35,7 +35,7 @@ In conclusion, being a k9 dog is a dangerous job and we should take better safet
 ## Skills Showcased 
 
 1. Technical Skills
-Tableau: Creating dashboards and visualizations.
+- **Tableau:** Creating dashboards and visualizations.
 Data Visualization: Using bar charts, geographic maps, and treemaps.
 Dashboard Development: Combining seven visualizations into one dashboard.
 Geographic Data Visualization: Displaying K9 deaths across different U.S. states.
