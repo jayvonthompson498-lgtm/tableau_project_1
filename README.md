@@ -36,17 +36,19 @@ In conclusion, being a k9 dog is a dangerous job and we should take better safet
 
 1. Technical Skills
 - **Tableau:** Creating dashboards and visualizations.
-Data Visualization: Using bar charts, geographic maps, and treemaps.
-Dashboard Development: Combining seven visualizations into one dashboard.
-Geographic Data Visualization: Displaying K9 deaths across different U.S. states.
+- **Data Visualization:** Using bar charts, geographic maps, and treemaps.
+- **Dashboard Development:** Combining seven visualizations into one dashboard.
+- **Geographic Data Visualization:** Displaying K9 deaths across different U.S. states.
+
 2. Analytical Skills
-Exploratory Data Analysis (EDA): Investigating patterns and trends within the dataset.
-Categorical Data Analysis: Comparing deaths by breed, sex, department, and cause of death.
-Descriptive Statistics: Summarizing data using counts, frequencies, and rankings.
-Trend Identification: Examining differences across ages and days of the week.
-Comparative Analysis: Comparing recorded deaths across multiple categories.
+- **Exploratory Data Analysis (EDA):** Investigating patterns and trends within the dataset.
+- **Categorical Data Analysis:** Comparing deaths by breed, sex, department, and cause of death.
+- **Descriptive Statistics:** Summarizing data using counts, frequencies, and rankings.
+- **Trend Identification:** Examining differences across ages and days of the week.
+- **Comparative Analysis:** Comparing recorded deaths across multiple categories.
+
 3. Communication Skills
-Data Storytelling: Communicating findings through visualizations.
-Analytical Thinking: Asking questions and identifying patterns worth investigating.
-Data Interpretation: Explaining what the results reveal.
-Critical Thinking: Recognizing limitations and avoiding unsupported conclusions.
+- **Data Storytelling:** Communicating findings through visualizations.
+- **Analytical Thinking:** Asking questions and identifying patterns worth investigating.
+- **Data Interpretation:** Explaining what the results reveal.
+- **Critical Thinking:** Recognizing limitations and avoiding unsupported conclusions.
