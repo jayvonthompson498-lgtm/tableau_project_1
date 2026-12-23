@@ -31,3 +31,22 @@ Gunfire (147) was the leading cause of death, followed by heatstroke (87), stuck
 ## Conclusion 
 
 In conclusion, being a k9 dog is a dangerous job and we should take better safety precautions to prevent unnecessary deaths from happening. One solution is ensuring that dogs on duty are properly hydrated in environments that have high temperatures. Another solution is making sure that k9 dogs have the proper safety equipment. Such as wearing a bulletproof vest. And a third and final solution would be holding officers more accountable. As the data showed some of these deaths were preventable and seemed like there was a lack of responsibility that led to more frequent deaths. The purpose of this project was to spread more awareness to the job field of k9 dogs and to open up conversations and studies around a topic we don’t usually talk about. If k9 dogs are going to be treated like officers we should try to best to take care of them live officers too. 
+
+## Skills Showcased 
+
+1. Technical Skills
+Tableau: Creating dashboards and visualizations.
+Data Visualization: Using bar charts, geographic maps, and treemaps.
+Dashboard Development: Combining seven visualizations into one dashboard.
+Geographic Data Visualization: Displaying K9 deaths across different U.S. states.
+2. Analytical Skills
+Exploratory Data Analysis (EDA): Investigating patterns and trends within the dataset.
+Categorical Data Analysis: Comparing deaths by breed, sex, department, and cause of death.
+Descriptive Statistics: Summarizing data using counts, frequencies, and rankings.
+Trend Identification: Examining differences across ages and days of the week.
+Comparative Analysis: Comparing recorded deaths across multiple categories.
+3. Communication Skills
+Data Storytelling: Communicating findings through visualizations.
+Analytical Thinking: Asking questions and identifying patterns worth investigating.
+Data Interpretation: Explaining what the results reveal.
+Critical Thinking: Recognizing limitations and avoiding unsupported conclusions.
