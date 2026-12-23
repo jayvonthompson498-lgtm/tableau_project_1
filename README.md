@@ -42,14 +42,4 @@ This is some of the most concerning information from these findings.  Gunfire be
     - **Buttons & Bookmarks:** To create a seamless navigation experience.
     - **Drill-Through:** To navigate from a high-level summary to a contextual, detialed view.
 
- ## Dashboard Overview 
-
-### Page 1: High-Level Market View 
-
-<img width="1440" height="900" alt="Screenshot 2026-12-21 at 7 33 10 AM" src="https://github.com/user-attachments/assets/70c409ee-4d22-4f6e-b005-b14523307052" />
-
-This is your mission control for the data job market. It showcases key KPIs like total job count, median salaries, and top kob titles to give you a quick understanding of what's happening in the job market a ta glance. 
-
-## Conclusion
-
 The dashboard showcases how Power Bi can transform raw job posting dtaa into a powerful tool for career analysis. It allows users to slice, filter, and drill through data to make informed descisions about their career paths. 
