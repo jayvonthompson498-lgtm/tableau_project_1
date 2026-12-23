@@ -43,3 +43,7 @@ This is some of the most concerning information from these findings.  Gunfire be
     - **Drill-Through:** To navigate from a high-level summary to a contextual, detialed view.
 
 The dashboard showcases how Power Bi can transform raw job posting dtaa into a powerful tool for career analysis. It allows users to slice, filter, and drill through data to make informed descisions about their career paths. 
+
+## Conclusion 
+
+In conclusion, being a k9 dog is a dangerous job and we should take better safety precautions to prevent unnecessary deaths from happening. One solution is ensuring that dogs on duty are properly hydrated in environments that have high temperatures. Another solution is making sure that k9 dogs have the proper safety equipment. Such as wearing a bulletproof vest. And a third and final solution would be holding officers more accountable. As the data showed some of these deaths were preventable and seemed like there was a lack of responsibility that led to more frequent deaths. The purpose of this project was to spread more awareness to the job field of k9 dogs and to open up conversations and studies around a topic we don’t usually talk about. If k9 dogs are going to be treated like officers we should try to best to take care of them live officers too. 
