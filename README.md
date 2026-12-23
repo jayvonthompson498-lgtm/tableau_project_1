@@ -28,7 +28,7 @@ Wednesday (88) and Thursday (84) were the most common day of the week deaths occ
 
 Gunfire (147) was the leading cause of death, followed by heatstroke (87), stuck by car (59), automobile (29), fall (27), gunfire inadvertent (26), stabbed (24). Other notable deaths are duty related illness, assaults, exposure to toxins, training accidents and drowning. Would more rules, regulations, safety precautions and policies prevent some of these deaths? 
 
-## Conclusion 
+## Conclusion (Draft/unfinished)
 
 In conclusion, being a k9 dog is a dangerous job and we should take better safety precautions to prevent unnecessary deaths from happening. One solution is ensuring that dogs on duty are properly hydrated in environments that have high temperatures. Another solution is making sure that k9 dogs have the proper safety equipment. Such as wearing a bulletproof vest. And a third and final solution would be holding officers more accountable. As the data showed some of these deaths were preventable and seemed like there was a lack of responsibility that led to more frequent deaths. The purpose of this project was to spread more awareness to the job field of k9 dogs and to open up conversations and studies around a topic we don’t usually talk about. If k9 dogs are going to be treated like officers we should try to best to take care of them live officers too. 
 
