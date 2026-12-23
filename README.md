@@ -28,22 +28,6 @@ The most common ages of death were 2 years (45), 3 years (58), 4 years (48), 5 y
  
 This is some of the most concerning information from these findings.  Gunfire being the most common with 147 makes the most sense. Heat strokes with 87 is unfortunate, but made sense with the states they were located in. Struck by vehicle with 59 and automobile with 29 are similar, but with high-speed chases and individuals trying to invade or being in busy areas makes sense. Some of these deaths, while less common, are head scratching. Dogs dying from falling (27), stabbings (24), on duty related illnesses (20), assaults, exposure to toxins and training accidents, drowning seem a bit avoidable. 
 
-
-## Skills Showcased 
-
-- **Data Transformation (ETL) with Power Query:** Cleaned, shaped, and prepared the raw data for analysis by holding blanks, changing data types, and creating new columns.
-- **Implicit Measures:** Formulated measures to derive key insights and KPIs like 'Median Yearly Salarly' and 'Job COunt'.
-- **Core Charts:** Utilized **Column, Bar, Line,** and **Area Charts** to compare job counts and track trends over time.
-- **Geospatial Analysis:** Leveraged **Map Charts** to visualize the global distribution of jobs.
-- **KPI Indicators & Tables:** Used **Cards** to display key metrics and **Tables** to provide graunlar, sortbale data.
-- **Dashboard Design** Designed an intuitive and visually appealing layout, exploring both common and uncommon chart types to best tell the data story.
-- **Interactive Reporting:**
-    - **Slicers:** To dynamically filter the report by Job Title.
-    - **Buttons & Bookmarks:** To create a seamless navigation experience.
-    - **Drill-Through:** To navigate from a high-level summary to a contextual, detialed view.
-
-The dashboard showcases how Power Bi can transform raw job posting dtaa into a powerful tool for career analysis. It allows users to slice, filter, and drill through data to make informed descisions about their career paths. 
-
 ## Conclusion 
 
 In conclusion, being a k9 dog is a dangerous job and we should take better safety precautions to prevent unnecessary deaths from happening. One solution is ensuring that dogs on duty are properly hydrated in environments that have high temperatures. Another solution is making sure that k9 dogs have the proper safety equipment. Such as wearing a bulletproof vest. And a third and final solution would be holding officers more accountable. As the data showed some of these deaths were preventable and seemed like there was a lack of responsibility that led to more frequent deaths. The purpose of this project was to spread more awareness to the job field of k9 dogs and to open up conversations and studies around a topic we don’t usually talk about. If k9 dogs are going to be treated like officers we should try to best to take care of them live officers too. 
