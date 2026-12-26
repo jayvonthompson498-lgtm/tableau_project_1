@@ -1,4 +1,4 @@
-# Behind the Badge: Understanding Police K9 deaths w/ Tableau
+# Behind the Badge: Understanding Police K9 Deaths w/ Tableau
 
 <img width="1440" height="900" alt="Screenshot 2026-12-21 at 7 33 10 AM" src="https://github.com/user-attachments/assets/d040810a-78fa-411f-95d0-c93277d7413b" />
 
